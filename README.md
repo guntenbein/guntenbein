@@ -8,12 +8,12 @@ Also on [LinkedIn](https://www.linkedin.com/in/aliaksei-novikau/) and [Medium](h
 
 ## Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [An editorial desk in a git repository](https://anovikau.com/writing/editorial-desk/) · Dec 10, 2026 
+<!-- BLOG-POST-LIST:START -->- [Start with the bill, not with the code](https://anovikau.com/writing/start-with-the-bill/) · Dec 11, 2026 
+- [An editorial desk in a git repository](https://anovikau.com/writing/editorial-desk/) · Dec 10, 2026 
 - [My site is home; LinkedIn gets a copy](https://anovikau.com/writing/home-first/) · Dec 9, 2026 
 - [Reminders at 9 a.m.: a date is not midnight UTC](https://anovikau.com/writing/reminders-at-9am/) · Dec 7, 2026 
 - [Repairing a tyre inflator with ChatGPT: what 12V 6000mAh really meant](https://anovikau.com/writing/compressor-repair/) · Dec 1, 2026 
 - [Our Flutter app got a web version in days. Then came the assumptions](https://anovikau.com/writing/flutter-web-in-days/) · Nov 30, 2026 
-- [How I write about my industry under NDA](https://anovikau.com/writing/writing-under-nda/) · Nov 27, 2026 
 <!-- BLOG-POST-LIST:END -->
 
 ## Selected projects
