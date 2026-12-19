@@ -8,12 +8,12 @@ Also on [LinkedIn](https://www.linkedin.com/in/aliaksei-novikau/) and [Medium](h
 
 ## Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [Green and wrong: checks that quietly lie](https://anovikau.com/writing/false-green/) · Dec 17, 2026 
+<!-- BLOG-POST-LIST:START -->- [Программист на сцене](https://anovikau.com/ru/writing/on-stage/) · Dec 18, 2026 
+- [Green and wrong: checks that quietly lie](https://anovikau.com/writing/false-green/) · Dec 17, 2026 
 - [From ticket to merge request: the agent does the routine, I keep the decisions](https://anovikau.com/writing/ticket-to-merge-request/) · Dec 16, 2026 
 - [Staff, not lead: why I&#39;m staying technical](https://anovikau.com/writing/staff-not-lead/) · Dec 15, 2026 
 - [Start with the bill, not with the code](https://anovikau.com/writing/start-with-the-bill/) · Dec 11, 2026 
 - [An editorial desk in a git repository](https://anovikau.com/writing/editorial-desk/) · Dec 10, 2026 
-- [My site is home; LinkedIn gets a copy](https://anovikau.com/writing/home-first/) · Dec 9, 2026 
 <!-- BLOG-POST-LIST:END -->
 
 ## Selected projects
